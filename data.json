@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "last_updated": "2026-12-22T07:00:41+08:00",
+  "last_updated": "2026-12-22T18:13:35+08:00",
   "market_performance": {
     "SPX": {
       "symbol": "^GSPC",
@@ -16,9 +16,9 @@
       "status": "ok",
       "note": "未調整價格資料；近月為所選近月區間首尾比較。交易時段內最後一筆日線可能尚未定案，不保證為即時行情。",
       "is_cached": false,
-      "retrieved_at": "2026-12-22T07:00:28+08:00",
-      "last_attempt_at": "2026-12-22T07:00:28+08:00",
-      "last_success_at": "2026-12-22T07:00:28+08:00",
+      "retrieved_at": "2026-12-22T18:13:24+08:00",
+      "last_attempt_at": "2026-12-22T18:13:24+08:00",
+      "last_success_at": "2026-12-22T18:13:24+08:00",
       "last_error": null
     },
     "IXIC": {
@@ -35,9 +35,9 @@
       "status": "ok",
       "note": "未調整價格資料；近月為所選近月區間首尾比較。交易時段內最後一筆日線可能尚未定案，不保證為即時行情。",
       "is_cached": false,
-      "retrieved_at": "2026-12-22T07:00:29+08:00",
-      "last_attempt_at": "2026-12-22T07:00:29+08:00",
-      "last_success_at": "2026-12-22T07:00:29+08:00",
+      "retrieved_at": "2026-12-22T18:13:25+08:00",
+      "last_attempt_at": "2026-12-22T18:13:25+08:00",
+      "last_success_at": "2026-12-22T18:13:25+08:00",
       "last_error": null
     },
     "NVDA": {
@@ -54,9 +54,9 @@
       "status": "ok",
       "note": "未調整價格資料；近月為所選近月區間首尾比較。交易時段內最後一筆日線可能尚未定案，不保證為即時行情。",
       "is_cached": false,
-      "retrieved_at": "2026-12-22T07:00:30+08:00",
-      "last_attempt_at": "2026-12-22T07:00:30+08:00",
-      "last_success_at": "2026-12-22T07:00:30+08:00",
+      "retrieved_at": "2026-12-22T18:13:26+08:00",
+      "last_attempt_at": "2026-12-22T18:13:26+08:00",
+      "last_success_at": "2026-12-22T18:13:26+08:00",
       "last_error": null
     },
     "AMD": {
@@ -73,9 +73,9 @@
       "status": "ok",
       "note": "未調整價格資料；近月為所選近月區間首尾比較。交易時段內最後一筆日線可能尚未定案，不保證為即時行情。",
       "is_cached": false,
-      "retrieved_at": "2026-12-22T07:00:30+08:00",
-      "last_attempt_at": "2026-12-22T07:00:30+08:00",
-      "last_success_at": "2026-12-22T07:00:30+08:00",
+      "retrieved_at": "2026-12-22T18:13:26+08:00",
+      "last_attempt_at": "2026-12-22T18:13:26+08:00",
+      "last_success_at": "2026-12-22T18:13:26+08:00",
       "last_error": null
     },
     "SOX": {
@@ -92,66 +92,66 @@
       "status": "ok",
       "note": "未調整價格資料；近月為所選近月區間首尾比較。交易時段內最後一筆日線可能尚未定案，不保證為即時行情。",
       "is_cached": false,
-      "retrieved_at": "2026-12-22T07:00:31+08:00",
-      "last_attempt_at": "2026-12-22T07:00:31+08:00",
-      "last_success_at": "2026-12-22T07:00:31+08:00",
+      "retrieved_at": "2026-12-22T18:13:27+08:00",
+      "last_attempt_at": "2026-12-22T18:13:27+08:00",
+      "last_success_at": "2026-12-22T18:13:27+08:00",
       "last_error": null
     },
     "VIX": {
       "symbol": "^VIX",
-      "price": 17.0,
-      "daily_pct": -2.24,
-      "month_pct": -36.14,
-      "period_20d_pct": -36.14,
-      "period_20d_start": "2026-11-23",
+      "price": 17.59,
+      "daily_pct": 3.47,
+      "month_pct": -33.92,
+      "period_20d_pct": -33.27,
+      "period_20d_start": "2026-11-24",
       "period_start": "2026-11-23",
-      "data_date": "2026-12-21",
-      "last_trade_date": "2026-12-21",
+      "data_date": "2026-12-22",
+      "last_trade_date": "2026-12-22",
       "source": "Yahoo Finance via yfinance",
       "status": "ok",
       "note": "未調整價格資料；近月為所選近月區間首尾比較。交易時段內最後一筆日線可能尚未定案，不保證為即時行情。",
       "is_cached": false,
-      "retrieved_at": "2026-12-22T07:00:32+08:00",
-      "last_attempt_at": "2026-12-22T07:00:32+08:00",
-      "last_success_at": "2026-12-22T07:00:32+08:00",
+      "retrieved_at": "2026-12-22T18:13:28+08:00",
+      "last_attempt_at": "2026-12-22T18:13:28+08:00",
+      "last_success_at": "2026-12-22T18:13:28+08:00",
       "last_error": null
     },
     "TWII": {
       "symbol": "^TWII",
-      "price": 39520.69,
-      "daily_pct": 2.82,
-      "month_pct": 7.36,
-      "period_20d_pct": 7.36,
-      "period_20d_start": "2026-11-23",
+      "price": 38667.49,
+      "daily_pct": -2.16,
+      "month_pct": 5.04,
+      "period_20d_pct": -3.63,
+      "period_20d_start": "2026-11-24",
       "period_start": "2026-11-23",
-      "data_date": "2026-12-21",
-      "last_trade_date": "2026-12-21",
-      "source": "Yahoo Finance via yfinance",
-      "status": "cached",
-      "note": "未調整價格資料；近月為所選近月區間首尾比較。交易時段內最後一筆日線可能尚未定案，不保證為即時行情。",
-      "is_cached": true,
-      "retrieved_at": "2026-12-21T18:21:24+08:00",
-      "last_attempt_at": "2026-12-22T07:00:32+08:00",
-      "last_success_at": "2026-12-21T18:21:24+08:00",
-      "last_error": "來源回傳較舊日期，保留既有快照。"
-    },
-    "TSMC": {
-      "symbol": "2330.TW",
-      "price": 2195.0,
-      "daily_pct": 3.29,
-      "month_pct": 8.13,
-      "period_20d_pct": 8.13,
-      "period_20d_start": "2026-11-23",
-      "period_start": "2026-11-23",
-      "data_date": "2026-12-21",
-      "last_trade_date": "2026-12-21",
+      "data_date": "2026-12-22",
+      "last_trade_date": "2026-12-22",
       "source": "Yahoo Finance via yfinance",
       "status": "ok",
       "note": "未調整價格資料；近月為所選近月區間首尾比較。交易時段內最後一筆日線可能尚未定案，不保證為即時行情。",
       "is_cached": false,
-      "retrieved_at": "2026-12-22T07:00:33+08:00",
-      "last_attempt_at": "2026-12-22T07:00:33+08:00",
-      "last_success_at": "2026-12-22T07:00:33+08:00",
+      "retrieved_at": "2026-12-22T18:13:28+08:00",
+      "last_attempt_at": "2026-12-22T18:13:28+08:00",
+      "last_success_at": "2026-12-22T18:13:28+08:00",
+      "last_error": null
+    },
+    "TSMC": {
+      "symbol": "2330.TW",
+      "price": 2145.0,
+      "daily_pct": -2.28,
+      "month_pct": 5.67,
+      "period_20d_pct": -3.81,
+      "period_20d_start": "2026-11-24",
+      "period_start": "2026-11-23",
+      "data_date": "2026-12-22",
+      "last_trade_date": "2026-12-22",
+      "source": "Yahoo Finance via yfinance",
+      "status": "ok",
+      "note": "未調整價格資料；近月為所選近月區間首尾比較。交易時段內最後一筆日線可能尚未定案，不保證為即時行情。",
+      "is_cached": false,
+      "retrieved_at": "2026-12-22T18:13:29+08:00",
+      "last_attempt_at": "2026-12-22T18:13:29+08:00",
+      "last_success_at": "2026-12-22T18:13:29+08:00",
       "last_error": null
     }
   },
@@ -423,7 +423,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "values": [
         100.0,
@@ -446,9 +447,10 @@
         89.29,
         76.56,
         65.33,
-        63.86
+        63.86,
+        66.08
       ],
-      "data_date": "2026-12-21",
+      "data_date": "2026-12-22",
       "status": "ok",
       "is_cached": false
     },
@@ -474,7 +476,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "values": [
         100.0,
@@ -497,11 +500,12 @@
         100.15,
         103.95,
         104.42,
-        107.36
+        107.36,
+        105.04
       ],
-      "data_date": "2026-12-21",
-      "status": "cached",
-      "is_cached": true
+      "data_date": "2026-12-22",
+      "status": "ok",
+      "is_cached": false
     },
     "TSMC": {
       "dates": [
@@ -525,7 +529,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "values": [
         100.0,
@@ -548,9 +553,10 @@
         99.51,
         102.96,
         104.68,
-        108.13
+        108.13,
+        105.67
       ],
-      "data_date": "2026-12-21",
+      "data_date": "2026-12-22",
       "status": "ok",
       "is_cached": false
     }
@@ -566,9 +572,9 @@
     "note": "上市市場融資金額；原始仟元換算為億元。未取得獨立融資維持率資料，故不估算。",
     "source_url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=json&selectType=ALL",
     "is_cached": false,
-    "retrieved_at": "2026-12-22T07:00:34+08:00",
-    "last_attempt_at": "2026-12-22T07:00:34+08:00",
-    "last_success_at": "2026-12-22T07:00:34+08:00",
+    "retrieved_at": "2026-12-22T18:13:29+08:00",
+    "last_attempt_at": "2026-12-22T18:13:29+08:00",
+    "last_success_at": "2026-12-22T18:13:29+08:00",
     "last_error": null
   },
   "treasury_yields": {
@@ -656,9 +662,9 @@
     "status": "ok",
     "note": "殖利率單位為%，利差為百分點。比較期為往前一個月當日或之前最近有效資料。",
     "is_cached": false,
-    "retrieved_at": "2026-12-22T07:00:36+08:00",
-    "last_attempt_at": "2026-12-22T07:00:36+08:00",
-    "last_success_at": "2026-12-22T07:00:36+08:00",
+    "retrieved_at": "2026-12-22T18:13:30+08:00",
+    "last_attempt_at": "2026-12-22T18:13:30+08:00",
+    "last_success_at": "2026-12-22T18:13:30+08:00",
     "last_error": null
   },
   "rate_market_monitor": {
@@ -667,8 +673,8 @@
     "status": "ok",
     "is_cached": false,
     "data_date": "2026-12-21",
-    "last_attempt_at": "2026-12-22T07:00:36+08:00",
-    "last_success_at": "2026-12-22T07:00:36+08:00",
+    "last_attempt_at": "2026-12-22T18:13:30+08:00",
+    "last_success_at": "2026-12-22T18:13:30+08:00",
     "last_error": null,
     "yield_3m_pct": 4.45,
     "yield_2y_pct": 4.86,
@@ -698,9 +704,9 @@
         "input_method": "automatic",
         "status": "ok",
         "is_cached": false,
-        "retrieved_at": "2026-12-22T07:00:36+08:00",
-        "last_attempt_at": "2026-12-22T07:00:36+08:00",
-        "last_success_at": "2026-12-22T07:00:36+08:00",
+        "retrieved_at": "2026-12-22T18:13:31+08:00",
+        "last_attempt_at": "2026-12-22T18:13:31+08:00",
+        "last_success_at": "2026-12-22T18:13:31+08:00",
         "last_error": null,
         "note": "來源未提供可辨識的目標價彙總更新日期。抓取時間不等於報告日期。目標價相對空間不是保證報酬。"
       },
@@ -721,9 +727,9 @@
         "input_method": "automatic",
         "status": "ok",
         "is_cached": false,
-        "retrieved_at": "2026-12-22T07:00:37+08:00",
-        "last_attempt_at": "2026-12-22T07:00:37+08:00",
-        "last_success_at": "2026-12-22T07:00:37+08:00",
+        "retrieved_at": "2026-12-22T18:13:32+08:00",
+        "last_attempt_at": "2026-12-22T18:13:32+08:00",
+        "last_success_at": "2026-12-22T18:13:32+08:00",
         "last_error": null,
         "note": "來源未提供可辨識的目標價彙總更新日期。抓取時間不等於報告日期。目標價相對空間不是保證報酬。"
       },
@@ -744,9 +750,9 @@
         "input_method": "automatic",
         "status": "ok",
         "is_cached": false,
-        "retrieved_at": "2026-12-22T07:00:38+08:00",
-        "last_attempt_at": "2026-12-22T07:00:38+08:00",
-        "last_success_at": "2026-12-22T07:00:38+08:00",
+        "retrieved_at": "2026-12-22T18:13:33+08:00",
+        "last_attempt_at": "2026-12-22T18:13:33+08:00",
+        "last_success_at": "2026-12-22T18:13:33+08:00",
         "last_error": null,
         "note": "來源未提供可辨識的目標價彙總更新日期。抓取時間不等於報告日期。目標價相對空間不是保證報酬。"
       },
@@ -767,9 +773,9 @@
         "input_method": "automatic",
         "status": "ok",
         "is_cached": false,
-        "retrieved_at": "2026-12-22T07:00:40+08:00",
-        "last_attempt_at": "2026-12-22T07:00:40+08:00",
-        "last_success_at": "2026-12-22T07:00:40+08:00",
+        "retrieved_at": "2026-12-22T18:13:34+08:00",
+        "last_attempt_at": "2026-12-22T18:13:34+08:00",
+        "last_success_at": "2026-12-22T18:13:34+08:00",
         "last_error": null,
         "note": "來源未提供可辨識的目標價彙總更新日期。抓取時間不等於報告日期。目標價相對空間不是保證報酬。"
       }
